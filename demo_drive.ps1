@@ -1,8 +1,8 @@
 ﻿# Demo: the trained driving model drives in GTA San Andreas, with traffic and traffic lights.
 #
 #   .\demo_drive.ps1                  # the show drive: two fixed routes, checked in the game beforehand (~3 min)
-#   .\demo_drive.ps1 -Mode lights     # 6 short drives at random traffic lights it never trained on
-#   .\demo_drive.ps1 -Mode roads      # 6 short drives on random roads it never trained on
+#   .\demo_drive.ps1 -Mode lights     # 6 short drives at random traffic lights (start points reserved for testing)
+#   .\demo_drive.ps1 -Mode roads      # 6 short drives on random roads (start points reserved for testing)
 #   .\demo_drive.ps1 -Cars 18         # heavier traffic (6, 12 or 18 cars around the car)
 #   .\demo_drive.ps1 -Drives 3        # drive more than once
 #   .\demo_drive.ps1 -GameDir "C:/Games/GTA San Andreas"   # where the game is installed (or set GTA_DIR)

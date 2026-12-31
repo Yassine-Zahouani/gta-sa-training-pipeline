@@ -15,7 +15,7 @@ learned from 627,635 steps (2,068 drives, about 253 km, part in the game and par
 
 ## Results
 
-Held-out test in the game, 2026-12-23: junctions and roads kept out of the policy's training data, 12 cars around.
+Test in the game, 2026-12-23, with 12 cars around. The start points (one in five) are reserved: training never picks them.
 
 | | Drives | Passed | Lights crossed (green / amber / red) |
 |---|---|---|---|
@@ -24,6 +24,8 @@ Held-out test in the game, 2026-12-23: junctions and roads kept out of the polic
 
 Read the score with these limits:
 
+- Reserved start points are not unknown streets. Training drives that began elsewhere passed within 10 m of 86 of the 100 test starts
+  (and 28 have a training drive starting within 15 m, in either direction).
 - The drives are short (median 61 m and 127 m). 14 of the 100 covered less than 30 m, mostly waiting at a red or in a queue.
 - "Passed" means no crash, red light, leaving the road or getting stuck.
 - The two failures were a start point on the wrong road level and a false collision signal. Both were fixed afterwards; the test was not run again.
@@ -90,8 +92,8 @@ the same rights as the game (administrator if the game runs as administrator):
 
 ```powershell
 .\demo_drive.ps1                 # two fixed routes, about 3 minutes
-.\demo_drive.ps1 -Mode lights    # random traffic lights kept out of training
-.\demo_drive.ps1 -Mode roads     # random roads kept out of training
+.\demo_drive.ps1 -Mode lights    # random starts at traffic lights, from the reserved test starts
+.\demo_drive.ps1 -Mode roads     # random starts on roads, from the reserved test starts
 ```
 
 Do not click another window while it drives: the game pauses.
