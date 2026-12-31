@@ -1,0 +1,98 @@
+{
+  "model": "models\\light_detector_v7_bumper.pt",
+  "train_frames": 9325,
+  "val": {
+    "frames": 2036,
+    "accuracy": 0.6242632865905762,
+    "per_class_recall": {
+      "none": 0.2887537993920973,
+      "red": 0.7462006079027356,
+      "amber": 0.452991452991453,
+      "green": 0.5145985401459854
+    },
+    "red_seen_as_green": 0.025835866261398176,
+    "red_missed_as_none": 0.14285714285714285,
+    "distance_mae_m": 9.106231033802032,
+    "confusion_rows_true_cols_pred": {
+      "labels": [
+        "none",
+        "red",
+        "amber",
+        "green"
+      ],
+      "matrix": [
+        [
+          95,
+          46,
+          150,
+          38
+        ],
+        [
+          188,
+          982,
+          112,
+          34
+        ],
+        [
+          6,
+          41,
+          53,
+          17
+        ],
+        [
+          29,
+          49,
+          55,
+          141
+        ]
+      ]
+    }
+  },
+  "test_unseen_spawns": {
+    "frames": 3314,
+    "accuracy": 0.7226915955543518,
+    "per_class_recall": {
+      "none": 0.2514450867052023,
+      "red": 0.8220588235294117,
+      "amber": 0.37786259541984735,
+      "green": 0.7987987987987988
+    },
+    "red_seen_as_green": 0.000980392156862745,
+    "red_missed_as_none": 0.05392156862745098,
+    "distance_mae_m": 7.755450904369354,
+    "confusion_rows_true_cols_pred": {
+      "labels": [
+        "none",
+        "red",
+        "amber",
+        "green"
+      ],
+      "matrix": [
+        [
+          87,
+          65,
+          157,
+          37
+        ],
+        [
+          110,
+          1677,
+          251,
+          2
+        ],
+        [
+          42,
+          108,
+          99,
+          13
+        ],
+        [
+          12,
+          40,
+          82,
+          532
+        ]
+      ]
+    }
+  }
+}

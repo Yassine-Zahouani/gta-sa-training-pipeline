@@ -1,0 +1,131 @@
+{
+  "schema_fingerprint": "484b98c9ff75ba81c63a38df99c7869d0e3ccf8b418343a5a2992446dc86d5f4",
+  "use_camera": false,
+  "schema": {
+    "schema_version": 8,
+    "ray_meanings": {
+      "blocked": 0.0,
+      "clear": 1.0,
+      "failed": 0.5
+    },
+    "ray_angles_deg": [
+      -135.0,
+      -90.0,
+      -45.0,
+      0.0,
+      45.0,
+      90.0,
+      135.0,
+      180.0
+    ],
+    "ray_ranges": [
+      12.0,
+      40.0
+    ],
+    "ray_probes": [
+      [
+        12.0,
+        0.35,
+        3.2
+      ],
+      [
+        40.0,
+        0.6,
+        2.5
+      ]
+    ],
+    "num_rays": 16,
+    "kinematic_feature_names": [
+      "lane_err",
+      "yaw_rate",
+      "road_left",
+      "road_dir_err",
+      "car_range",
+      "ped_range",
+      "car_damaged",
+      "ray_-135deg_12m",
+      "ray_-135deg_40m",
+      "ray_-90deg_12m",
+      "ray_-90deg_40m",
+      "ray_-45deg_12m",
+      "ray_-45deg_40m",
+      "ray_0deg_12m",
+      "ray_0deg_40m",
+      "ray_45deg_12m",
+      "ray_45deg_40m",
+      "ray_90deg_12m",
+      "ray_90deg_40m",
+      "ray_135deg_12m",
+      "ray_135deg_40m",
+      "ray_180deg_12m",
+      "ray_180deg_40m",
+      "prox_right",
+      "prox_left",
+      "clear_right",
+      "clear_left",
+      "speed",
+      "turn_ahead",
+      "aim_8m",
+      "aim_20m",
+      "light_red",
+      "light_amber",
+      "light_green",
+      "light_dist",
+      "red_memory",
+      "green_memory",
+      "cam_lane_err",
+      "cam_road_left",
+      "cam_dir_err",
+      "cam_turn_ahead",
+      "cam_aim_8m",
+      "cam_aim_20m",
+      "map_available",
+      "nav_left",
+      "nav_right"
+    ],
+    "kinematic_dims": 46,
+    "actions": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.35,
+        0.0
+      ],
+      [
+        0.65,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0
+      ],
+      [
+        -0.35,
+        0.0
+      ],
+      [
+        0.35,
+        0.5
+      ],
+      [
+        0.35,
+        -0.5
+      ],
+      [
+        0.35,
+        1.0
+      ],
+      [
+        0.35,
+        -1.0
+      ]
+    ],
+    "use_camera": false
+  }
+}

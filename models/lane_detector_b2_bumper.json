@@ -1,0 +1,78 @@
+{
+  "model": "models\\lane_detector_b2_bumper.pt",
+  "train_frames": 20170,
+  "val": {
+    "lane_err": {
+      "mae_norm": 0.2596,
+      "mae_m": 0.467,
+      "corr": 0.612
+    },
+    "road_left": {
+      "mae_norm": 0.076,
+      "corr": 0.481
+    },
+    "road_dir_err": {
+      "mae_norm": 0.1562,
+      "mae_deg": 4.687,
+      "corr": 0.482
+    },
+    "turn_ahead": {
+      "mae_norm": 0.2127,
+      "mae_deg": 19.141,
+      "corr": 0.166
+    },
+    "aim_8m": {
+      "mae_norm": 0.1431,
+      "mae_deg": 12.882,
+      "corr": 0.096
+    },
+    "aim_20m": {
+      "mae_norm": 0.1513,
+      "mae_deg": 13.62,
+      "corr": 0.073
+    },
+    "mean_mae_norm": 0.1665,
+    "off_lane": {
+      "frames": 868,
+      "side_right": 0.847,
+      "mae_m": 0.763
+    }
+  },
+  "test_unseen_roads": {
+    "lane_err": {
+      "mae_norm": 0.3089,
+      "mae_m": 0.556,
+      "corr": 0.326
+    },
+    "road_left": {
+      "mae_norm": 0.086,
+      "corr": 0.414
+    },
+    "road_dir_err": {
+      "mae_norm": 0.163,
+      "mae_deg": 4.89,
+      "corr": 0.431
+    },
+    "turn_ahead": {
+      "mae_norm": 0.1999,
+      "mae_deg": 17.991,
+      "corr": 0.315
+    },
+    "aim_8m": {
+      "mae_norm": 0.1233,
+      "mae_deg": 11.097,
+      "corr": 0.228
+    },
+    "aim_20m": {
+      "mae_norm": 0.1287,
+      "mae_deg": 11.582,
+      "corr": 0.243
+    },
+    "mean_mae_norm": 0.1683,
+    "off_lane": {
+      "frames": 1610,
+      "side_right": 0.712,
+      "mae_m": 1.079
+    }
+  }
+}

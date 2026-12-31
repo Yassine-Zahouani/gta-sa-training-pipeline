@@ -1,0 +1,92 @@
+{
+  "model": "models\\junction_detector_v4.pt",
+  "train_frames": 13977,
+  "val": {
+    "frames": 2071,
+    "mae_m": 18.2,
+    "corr": 0.47,
+    "near_recall": 0.419,
+    "near_precision": 0.656,
+    "bands": {
+      "0-8": {
+        "n": 178,
+        "pred_median": 22.1,
+        "mae_m": 19.9
+      },
+      "8-14": {
+        "n": 123,
+        "pred_median": 21.4,
+        "mae_m": 11.7
+      },
+      "14-18": {
+        "n": 95,
+        "pred_median": 26.0,
+        "mae_m": 9.3
+      },
+      "18-22": {
+        "n": 115,
+        "pred_median": 25.2,
+        "mae_m": 7.2
+      },
+      "22-28": {
+        "n": 172,
+        "pred_median": 29.3,
+        "mae_m": 5.9
+      },
+      "28-40": {
+        "n": 229,
+        "pred_median": 30.5,
+        "mae_m": 6.4
+      },
+      "40-60.1": {
+        "n": 1159,
+        "pred_median": 32.5,
+        "mae_m": 24.6
+      }
+    }
+  },
+  "test_unseen_roads": {
+    "frames": 4065,
+    "mae_m": 19.17,
+    "corr": 0.383,
+    "near_recall": 0.377,
+    "near_precision": 0.649,
+    "bands": {
+      "0-8": {
+        "n": 503,
+        "pred_median": 23.1,
+        "mae_m": 19.7
+      },
+      "8-14": {
+        "n": 260,
+        "pred_median": 23.2,
+        "mae_m": 12.7
+      },
+      "14-18": {
+        "n": 210,
+        "pred_median": 25.1,
+        "mae_m": 9.0
+      },
+      "18-22": {
+        "n": 248,
+        "pred_median": 25.6,
+        "mae_m": 6.5
+      },
+      "22-28": {
+        "n": 270,
+        "pred_median": 28.3,
+        "mae_m": 4.7
+      },
+      "28-40": {
+        "n": 442,
+        "pred_median": 31.2,
+        "mae_m": 5.2
+      },
+      "40-60.1": {
+        "n": 2132,
+        "pred_median": 30.9,
+        "mae_m": 27.0
+      }
+    }
+  }
+}

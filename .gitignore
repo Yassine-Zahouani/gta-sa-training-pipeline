@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+/data/*
+!/data/bad_spawns.txt
+/reports/
+/models/*_episodes.jsonl
+/models/new_*
+/models/dagger/new_*
+*.log
+*.obj
+*.exp
+*.lib

@@ -1,0 +1,7 @@
+numpy>=2.0
+Pillow>=10.0
+torch>=2.0
+gymnasium>=1.0
+stable-baselines3>=2.7
+sb3-contrib>=2.7
+pymem>=1.13

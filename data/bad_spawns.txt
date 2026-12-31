@@ -1,0 +1,16 @@
+-2233.5 1019.8 sidewalk wheels ['DEFAULT', 'DEFAULT', 'PAVEMENT', 'PAVEMENT'], left -2.7 m, edg
+1178.9 -1822.7 only 5.5 m wide
+1504.2 -988.8 PAVEMENT 0 m ahead
+1540.9 -963.4 PAVEMENT 0 m ahead
+1530.4 -927.5 PAVEMENT 0 m ahead
+2671.4 -1408.9 PAVEMENT 10 m ahead
+2674.4 -1412.8 PAVEMENT 10 m ahead
+1175.8 -1770.6 only 6.0 m wide
+2269.6 -1483.9 RAILTRACK 0 m ahead
+-2818.7 1275.5 only 7.5 m wide
+-2744.4 1289.0 only 7.0 m wide
+-2851.6 1230.3 only 5.0 m wide
+-1924.1 -720.1 GRASS_MEDIUM_LUSH 10 m ahead
+-2562.0 157.6 PAVEMENT 10 m ahead
+-2217.5 1019.8 only 6.5 m wide
+2427.2 963.1 PAVEMENT 10 m ahead
